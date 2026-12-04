@@ -61,9 +61,9 @@ runs:
     # Execute golangci-lint
     - name: Download golangci-lint configuration file
       shell: bash
-      run: cp ${GITHUB_ACTION_PATH}/golangci.yml ${{ inputs.working-directory }}/.golangci.yml
+      run: cp "$GITHUB_ACTION_PATH/golangci.yml" "$WORKING_DIRECTORY/.golangci.yml"
       env:
-        working_directory: ${{ inputs.working-directory }}
+        WORKING_DIRECTORY: ${{ inputs.working-directory }}
 
     # Some projects have no vendor directory (mostly because they are actually a library)
     - name: "Configure modules download mode"
