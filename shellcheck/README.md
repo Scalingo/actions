@@ -16,7 +16,7 @@ severity or higher, or encounters an error.
   Version of ShellCheck to use.\
   Must match a tag of the [`koalaman/shellcheck-alpine`](https://hub.docker.com/r/koalaman/shellcheck/tags)
   Docker image.\
-  Defaults to `v0.11.0`.
+  Defaults to `v0.12.0`.
 
 - `severity` (opt):\
   Minimum severity of findings to report.\
@@ -67,7 +67,7 @@ jobs:
       - name: Check shell scripts
         uses: Scalingo/actions/shellcheck@main
         with:
-          version: v0.11.0
+          version: v0.12.0
           severity: style
           enable_all_checks: true
           files: |
