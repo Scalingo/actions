@@ -36,6 +36,7 @@ linters:
     - nakedret
     - nestif
     - nilnesserr
+    - nlreturn
     - noinlineerr
     - nonamedreturns
     - nosprintfhostport
